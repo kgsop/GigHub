@@ -5,7 +5,6 @@ import {
   Briefcase,
   CheckCircle2,
   UserCircle,
-  Settings,
 } from "lucide-react";
 import DashboardLayout from "../../components/layout/DashboardLayout";
 
@@ -16,7 +15,6 @@ const FREELANCER_LINKS = [
   { label: "Active Projects", to: "/freelancer/active", icon: Briefcase },
   { label: "Completed Projects", to: "/freelancer/completed", icon: CheckCircle2 },
   { label: "My Profile", to: "/freelancer/profile", icon: UserCircle },
-  { label: "Settings", to: "/freelancer/settings", icon: Settings },
 ];
 
 export default function FreelancerLayout() {

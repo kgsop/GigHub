@@ -6,7 +6,6 @@ import {
   Users,
   CheckCircle2,
   UserCircle,
-  Settings,
 } from "lucide-react";
 import DashboardLayout from "../../components/layout/DashboardLayout";
 
@@ -18,7 +17,6 @@ const CLIENT_LINKS = [
   { label: "Hired Freelancers", to: "/client/hired", icon: Users },
   { label: "Completed Projects", to: "/client/completed", icon: CheckCircle2 },
   { label: "Profile", to: "/client/profile", icon: UserCircle },
-  { label: "Settings", to: "/client/settings", icon: Settings },
 ];
 
 export default function ClientLayout() {

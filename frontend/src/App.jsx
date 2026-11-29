@@ -23,7 +23,6 @@ const PublicFreelancerProfilePage = lazy(() =>
   import("./pages/Profile/PublicFreelancerProfilePage")
 );
 const LegalPage = lazy(() => import("./pages/Home/LegalPage"));
-const SettingsPage = lazy(() => import("./pages/Profile/SettingsPage"));
 
 // Freelancer
 const FreelancerLayout = lazy(() =>
@@ -145,7 +144,6 @@ export default function App() {
           <Route path="active" element={<ActiveProjects />} />
           <Route path="completed" element={<FreelancerCompletedProjects />} />
           <Route path="profile" element={<FreelancerProfile />} />
-          <Route path="settings" element={<SettingsPage />} />
         </Route>
 
         {/* Client Dashboard */}
@@ -171,7 +169,6 @@ export default function App() {
           <Route path="hired" element={<HiredFreelancers />} />
           <Route path="completed" element={<ClientCompletedProjects />} />
           <Route path="profile" element={<ClientProfile />} />
-          <Route path="settings" element={<SettingsPage />} />
         </Route>
 
         {/* Admin Dashboard */}
@@ -187,7 +184,6 @@ export default function App() {
         >
           <Route index element={<Navigate to="overview" replace />} />
           <Route path="overview" element={<AdminOverview />} />
-          <Route path="settings" element={<SettingsPage />} />
         </Route>
 
         {/* Catch-all */}

@@ -121,13 +121,7 @@ export default function FreelancerProfile() {
           </div>
         </div>
 
-        <div className="mt-6 flex items-start gap-3 rounded-2xl border border-white/10 bg-abyss/70 p-4 text-xs text-ink-secondary">
-          <Info className="mt-0.5 h-4 w-4 shrink-0 text-cyan" />
-          <span>
-            Profile editing is unavailable because the backend currently provides{" "}
-            <code className="text-cyan">GET /api/users/profile</code> without an update endpoint.
-          </span>
-        </div>
+        
       </div>
 
       <div className="space-y-4">

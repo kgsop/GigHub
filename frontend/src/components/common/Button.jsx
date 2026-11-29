@@ -3,7 +3,7 @@ import { Loader2 } from "lucide-react";
 
 const VARIANTS = {
   primary:
-    "bg-brand-gradient text-white shadow-neon hover:shadow-[0_0_32px_rgba(139,92,246,0.48)] border border-white/15",
+    "bg-brand-gradient button-gradient-flow text-white shadow-neon hover:shadow-[0_0_32px_rgba(139,92,246,0.48)] border border-white/15",
   secondary:
     "bg-card/90 text-ink-primary border border-white/15 hover:border-cyan/50 hover:bg-card hover:shadow-neon-cyan",
   outline:
